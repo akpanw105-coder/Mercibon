@@ -1,0 +1,6 @@
+{
+  "name": "Mercibon Ventures",
+  "description": "Retail Business Management System for Nigerian traders selling eggs, garri, rice, beans, palm oil, groundnut oil, crayfish, and grains.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
